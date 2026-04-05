@@ -91,19 +91,6 @@ https://finance-backend-2v8o.onrender.com/api/analytics/dashboard
 - Protected routes using middleware  
 
 ---
-
-## 📂 Project Structure
-src/
- ├── controllers/
- ├── models/
- ├── routes/
- ├── middleware/
- ├── config/
- ├── seeder/
- ├── app.js
- └── server.js
----
-
 ## ⚙️ Setup Instructions
 
 ### 1️⃣ Clone Repository
