@@ -93,7 +93,6 @@ https://finance-backend-2v8o.onrender.com/api/analytics/dashboard
 ---
 
 ## 📂 Project Structure
-
 src/
  ├── controllers/
  ├── models/
@@ -103,7 +102,6 @@ src/
  ├── seeder/
  ├── app.js
  └── server.js
-
 ---
 
 ## ⚙️ Setup Instructions
